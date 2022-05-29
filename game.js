@@ -1,6 +1,6 @@
 const textElement = document.getElementById('text')
 const optionButtonsElement = document.getElementById('option-buttons')
-// Global variable function 
+// Global variable 
 let state = {}
 
 // start game
